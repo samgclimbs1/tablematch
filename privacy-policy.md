@@ -80,7 +80,9 @@ or photos.
 identifier that isn't connected to your name, email or phone number.
 
 **Data on your phone.** Your preferences, the taste profile TableMatch learns from your
-swipes, and tonight's table are saved on your phone. They don't leave it, except for the
+swipes, and tonight's table are saved on your phone. So are the places you swipe down on for
+“Not sure”, kept as Google place identifiers with cuisine, price and style for up to 180 days, so
+they can come back another day. None of this leaves your phone, except for the
 table data described above and, once you sign in, your taste profile, swiped places, Want
 to go and Been there lists and trip lists, which are stored in Firebase with your account. A
 trip list keeps its name, and a rough center (about 100 m) only when the area came from Apple
