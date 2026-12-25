@@ -70,6 +70,13 @@ like “Loved by 8 tables nearby”, our server keeps which tables have each pla
 app only ever shows how many other tables, and only from 3 up, never which ones. Table data is kept until you leave the table or delete your
 account; a table with nobody left is deleted.
 
+**Reporting and blocking.** If you report someone at a table, the people who run TableMatch get
+your name and theirs, the reason, anything you add, the table's name and any booking names and
+notes they wrote there, so we can look into it. The person isn't told who reported them. Reports
+are deleted after 180 days. If you block someone, our server keeps who they are and the name they
+used, so their name and notes stay hidden from you and you can't join each other's tables. Only
+you see your block list, and unblocking removes them from it.
+
 **Your account (optional).** You can sign in with Apple or Google. TableMatch receives an
 account identifier and, if you allow it, your name and email (Apple may give a private relay
 address). Your account stores your taste profile, which places you’ve swiped, your Want to
@@ -172,7 +179,8 @@ the weekly counts and the usage stats described above, we don't collect analytic
 In the app: **Settings › Delete account** (or **Delete all my data** if you never signed in).
 This deletes your account and everything saved in it, removes you, your votes, your thumbs and
 your Tonight picks from every table, deletes tables with nobody left, and erases everything
-stored on your phone. It also deletes your push tokens. Deleted data can stay in a backup for up to 14 days. Crash and performance reports aren't
+stored on your phone. It also deletes your push tokens and your block list, and takes your name off
+reports you sent. Reports about you are kept until they are 180 days old. Deleted data can stay in a backup for up to 14 days. Crash and performance reports aren't
 linked to you, so we can't find yours to delete them; Expo deletes them after 90 days.
 Deleting the app also removes the data on your phone. If you signed in, deleting the app
 doesn't delete your account: your account and what it saves (taste profile, swiped places,

@@ -16,6 +16,11 @@ location and search by neighborhood, city or ZIP code.
 **How do tables work?**
 Make a table on the Tables tab and share the code. When everyone at the table likes a place (on the table or on their own), it lands on the table’s list. At a table of 4 or more, all but one person is enough. Tap We went after you go, and give a 👍 or 👎.
 
+**How do I report or block someone?**
+Open the table and tap the names at the top. Next to each person are Report and Block. Blocking
+hides their name and notes from you, and you can’t join each other’s tables. To undo it, use the same
+list or Settings › Blocked people. You can also email us at the address above.
+
 **How does Tonight work?**
 On a table, tap Tonight. Everyone picks the cuisines they’re in the mood for and the kind of
 night. TableMatch shows the same 3 open places from your list on every phone, and the first
