@@ -1,8 +1,13 @@
+---
+title: TableMatch
+---
+
 # TableMatch
 
-Swipe on real restaurants with the people you're eating with, until everyone says yes.
+Decide dinner with friends. Everyone picks Go or Skip on real places nearby, and the spots
+your table agrees on land on your list.
 
-- [Privacy policy](privacy-policy.md)
-- [Help and support](support.md)
+- [Privacy policy](privacy-policy.html)
+- [Support](support.html)
 
-Contact: **tablematchsupport@gmail.com**
+Contact: tablematchsupport@gmail.com
