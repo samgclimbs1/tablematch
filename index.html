@@ -1,0 +1,115 @@
+---
+layout: null
+---
+{%- assign launched = false -%}
+{%- if site.app_store_url and site.app_store_url != "" -%}{%- assign launched = true -%}{%- endif -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TableMatch: Pick where to eat, together</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="canonical" href="{{ '/' | absolute_url }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TableMatch: Pick where to eat, together">
+<meta property="og:description" content="Everyone picks Go or Skip on their own phone. The places your table agrees on land on one list.">
+<meta property="og:url" content="{{ '/' | absolute_url }}">
+<meta property="og:image" content="{{ '/assets/img/share.png' | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E11D48">
+<link rel="icon" href="assets/img/icon-64.png">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="brand"><img src="assets/img/icon-180.png" width="44" height="44" alt="">TableMatch</p>
+    <div class="pitch">
+      <h1>“Anything’s fine” is not a restaurant.</h1>
+      <p class="lead">TableMatch is an iPhone app where everyone picks Go or Skip on nearby restaurants, and the places your table agrees on land on one list.</p>
+      {% include cta.html id="top" %}
+    </div>
+
+    <section class="demo" aria-labelledby="demo-title">
+      <h2 id="demo-title">Try it. You’re at a table of four.</h2>
+      <div class="deck" id="deck">
+        <article class="card">
+          <img src="assets/img/tacos.webp" width="800" height="1000" alt="Tacos with lime" draggable="false">
+          <div class="info"><h3>Comal &amp; Lime</h3><p>Mexican, $</p></div>
+        </article>
+      </div>
+      <div class="choices" id="choices" hidden>
+        <button type="button" class="skip" data-vote="skip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Skip</button>
+        <button type="button" class="go" data-vote="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4.5 4.5L19 7.5"/></svg>Go</button>
+      </div>
+      <p class="result" id="result" role="status">Go if you’d eat there. Skip if you wouldn’t.</p>
+      {% if launched %}<a class="button" id="after" href="{{ site.app_store_url }}" hidden>Get it on the App Store</a>
+      {% elsif site.kit_form_id != "" %}<a class="button" id="after" href="#email-top" hidden>Get an email when it’s out</a>
+      {% endif %}<p class="fine">These restaurants and friends are made up. The app shows real places near you.</p>
+    </section>
+  </div>
+</header>
+
+<main>
+  <section class="list">
+    <div class="wrap">
+      <div class="words">
+        <h2>The list is what you agreed on.</h2>
+        <p>Make a table for date night or the Friday crew, up to eight people, and share the code. Everyone answers on their own phone, whenever they like.</p>
+        <p>A place goes on the list when your table agrees. For two or three of you, that’s everyone. For four or more, it’s all but one, so a single holdout can’t sink dinner.</p>
+        <p>Got a date in mind? Plan a night up to 90 days out.</p>
+      </div>
+      <div class="phone"><img src="assets/img/table-light.webp" width="720" height="1564" loading="lazy" alt="A table called Friday nights with four people. Its Want to go list shows three restaurants, and one says 3 of 4 want to go."></div>
+    </div>
+  </section>
+
+  <section class="tonight">
+    <div class="wrap">
+      <div class="phones">
+        <div class="phone mood"><img src="assets/img/tonight-mood-dark.webp" width="720" height="1564" loading="lazy" alt="Tonight asks what you’re in the mood for and what kind of night it is."></div>
+        <div class="phone"><img src="assets/img/tonight-picked-dark.webp" width="720" height="1564" loading="lazy" alt="Tonight’s pick is Nonna Ida’s, with buttons for directions, calling and adding it to your calendar."></div>
+      </div>
+      <div class="words">
+        <h2>Tonight gets you out the door.</h2>
+        <p>Everyone says what they’re in the mood for. Tonight suggests three places from your list that are open now, the same three on every phone.</p>
+        <p>The first one everyone likes is the pick. Tap I’m in, get directions, or add it to your calendar.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="questions">
+    <div class="wrap">
+      <h2>Before you ask</h2>
+      <dl>
+        {% unless launched %}<div><dt>When is it out?</dt><dd>Soon. There’s no date yet, so the email is the easiest way to know.</dd></div>{% endunless %}
+        <div><dt>What does it cost?</dt><dd>It’s free.</dd></div>
+        <div><dt>Is it on Android?</dt><dd>iPhone only for now.</dd></div>
+        <div><dt>Do I need an account?</dt><dd>Not to look around. To make or join a table, sign in with Apple or Google.</dd></div>
+        <div><dt>Where do the restaurants come from?</dt><dd>Google Maps, with photos, hours and reviews.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="last">
+    <div class="wrap">
+      <h2>Pick where to eat, together.</h2>
+      {% include cta.html id="bottom" %}
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>TableMatch</p>
+    <nav aria-label="Site"><a href="privacy-policy.html">Privacy policy</a><a href="support.html">Support</a><a href="mailto:tablematchsupport@gmail.com">tablematchsupport@gmail.com</a></nav>
+    <p class="credit">Food photos by Christine Siracusa, John Aledia, Daniel, Kura Tregenza and Nicholas Grande on Unsplash. App screens show made-up restaurants.</p>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

@@ -1,3 +1,14 @@
 title: TableMatch
-description: Privacy policy and support for the TableMatch iPhone app
+description: Pick where to eat, together. An iPhone app where everyone picks Go or Skip on nearby restaurants, and the places your table agrees on land on one list.
+url: https://samgclimbs1.github.io
+baseurl: /tablematch
 theme: jekyll-theme-minimal
+
+# The number of the Kit form that collects launch emails (Kit > Grow > Landing Pages & Forms).
+# While it is empty, the page says "Coming soon to iPhone" and shows no email box.
+kit_form_id: ""
+
+# Launch day: paste the App Store link here. Every email box becomes a download button.
+app_store_url: ""
+
+exclude: [README.md]
