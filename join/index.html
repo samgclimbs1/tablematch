@@ -1,0 +1,83 @@
+---
+layout: null
+---
+{%- assign launched = false -%}
+{%- if site.app_store_url and site.app_store_url != "" -%}{%- assign launched = true -%}{%- endif -%}
+{%- capture get_app -%}
+{%- if launched -%}<a class="button plain" href="{{ site.app_store_url }}">Get TableMatch on the App Store</a>
+{%- elsif site.tiktok_url and site.tiktok_url != "" -%}<a class="button plain" href="{{ site.tiktok_url }}">Follow on TikTok for launch news</a>
+{%- endif -%}
+{%- endcapture -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!--
+  Where the app's invite links land: join/?code=TABLE-XXXXXX. It always opens in the browser, shows
+  the code and offers the app's own link. It never redirects by itself, because Safari shows an
+  error for tablematch:// when the app isn't installed.
+-->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<!-- The code is in this page's address: don't pass it on to the App Store or anywhere else. -->
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="format-detection" content="telephone=no">
+<title>Join my table on TableMatch</title>
+<meta name="description" content="Help me pick where we eat. Open this invite to join my table on TableMatch.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TableMatch">
+<meta property="og:title" content="Join my table on TableMatch">
+<meta property="og:description" content="Help me pick where we eat. Open this invite to join my table.">
+<meta property="og:image" content="{{ '/assets/img/share.png' | absolute_url }}">
+<meta name="theme-color" content="#E11D48">
+<link rel="icon" href="../assets/img/icon-64.png">
+<link rel="apple-touch-icon" href="../assets/img/icon-180.png">
+<link rel="stylesheet" href="../assets/join.css">
+</head>
+<body>
+<main>
+  <p class="brand"><img src="../assets/img/icon-180.png" width="40" height="40" alt="">TableMatch</p>
+
+  <section id="invite" hidden>
+    <h1>Join my table</h1>
+    <p>Help me pick where we eat. We each pick Go or Skip on nearby restaurants, and the places our table agrees on land on one list.</p>
+
+    <div class="card">
+      <p class="label" id="code-label">Table code</p>
+      <p class="code" id="code" aria-labelledby="code-label code"></p>
+      <button type="button" id="copy">Copy code</button>
+      <p class="help" id="copy-help" hidden>Couldn’t copy. Press and hold the code, then tap Copy.</p>
+    </div>
+    <p class="quiet" id="copy-status" role="status"></p>
+
+    <a class="button" id="open" href="#">Open in TableMatch</a>
+    {{ get_app }}
+    {% if launched %}<p class="note">No app yet? Install it, then come back here and tap Open in TableMatch. It’s free, and iPhone only for now.</p>
+    {% else %}<p class="note">No app yet? TableMatch is coming soon to iPhone. Keep this code, and use it once the app is out.</p>
+    {% endif %}
+    <h2>If the app doesn’t open</h2>
+    <ol>
+      <li>Copy the code above.</li>
+      <li>In TableMatch, tap <b>Tables</b>.</li>
+      <li>Tap <b>Join with code</b> and paste it.</li>
+    </ol>
+  </section>
+
+  <section id="missing">
+    <h1>This invite is missing its code</h1>
+    <p>Part of the link may have been cut off when it was shared. Ask your friend for the table code. It looks like <span class="example">TABLE-AB2CD7</span>.</p>
+    <noscript><p>This page needs JavaScript to read the code from the link. If the link ends in code= and a code, enter that code in TableMatch.</p></noscript>
+    <h2>When you have the code</h2>
+    <ol>
+      <li>In TableMatch, tap <b>Tables</b>.</li>
+      <li>Tap <b>Join with code</b> and enter it.</li>
+    </ol>
+    {{ get_app }}
+    {% unless launched %}<p class="note">No app yet? TableMatch is coming soon to iPhone.</p>{% endunless %}
+  </section>
+</main>
+<footer><a href="../">About TableMatch</a><a href="../privacy-policy.html">Privacy policy</a><a href="../support.html">Support</a></footer>
+<script src="../assets/join.js"></script>
+</body>
+</html>
