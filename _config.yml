@@ -4,9 +4,9 @@ url: https://samgclimbs1.github.io
 baseurl: /tablematch
 theme: jekyll-theme-minimal
 
-# The full link to TableMatch's TikTok, such as https://www.tiktok.com/@name. Before launch, the
+# The full link to TableMatch's TikTok. Before launch, the
 # page asks people to follow it for launch news. While it is empty, there is no follow button.
-tiktok_url: ""
+tiktok_url: "https://www.tiktok.com/@tablematch4"
 
 # Launch day: paste the App Store link here. The page switches to download buttons.
 app_store_url: ""
