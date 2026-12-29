@@ -1,0 +1,36 @@
+@font-face{font-family:Fraunces;src:url(fonts/fraunces.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+/* On iPhone, sizes follow the reader's own text size setting. */
+html{font-size:17px;-webkit-text-size-adjust:100%}
+@supports(font:-apple-system-body){html{font:-apple-system-body}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:#E11D48;color:#fff;color-scheme:light;font:1rem/1.5 Inter,system-ui,sans-serif}
+main,footer{width:100%;max-width:29rem;margin-inline:auto;padding-inline:max(20px,env(safe-area-inset-left)) max(20px,env(safe-area-inset-right))}
+main{flex:1;padding-top:max(20px,env(safe-area-inset-top));padding-bottom:28px}
+p,h1,h2,ol{margin:0}
+p{text-wrap:pretty}
+h1,.brand,.code{font-family:Fraunces,Georgia,serif;font-weight:600}
+.brand{display:flex;align-items:center;gap:12px;font-size:1.3rem;margin-bottom:28px}
+.brand img{border-radius:22.5%}
+h1{font-size:2.4rem;line-height:1.08;letter-spacing:-.015em;margin-bottom:12px;text-wrap:balance}
+h2{font-size:1rem;font-weight:650;margin:32px 0 10px}
+.card{margin:24px 0 20px;padding:20px 20px 16px;border-radius:26px;background:#FAF8F5;color:#1C1917;text-align:center;box-shadow:0 14px 30px rgb(90 5 25/.35);container-type:inline-size}
+.label{font-size:.9rem;color:#57534E}
+/* Most codes are about 8 em wide and stay on one line. The script shrinks wider ones. */
+.code{font-size:min(2.4rem,100cqi/8.4);line-height:1.25;white-space:nowrap;font-variant-numeric:lining-nums;-webkit-user-select:all;user-select:all}
+.code::selection{background:#E11D48;color:#fff}
+.card button{min-height:44px;margin-top:8px;padding:8px 20px;border:0;border-radius:14px;background:#F1EDE7;color:#1C1917;font:600 .95rem/1.2 Inter,system-ui,sans-serif;cursor:pointer}
+.help{margin-top:8px;font-size:.9rem;color:#57534E}
+.quiet{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.button{display:flex;align-items:center;justify-content:center;min-height:52px;padding:12px 20px;border-radius:14px;background:#1C1917;color:#fff;font-weight:600;line-height:1.25;text-align:center;text-wrap:balance;text-decoration:none}
+.button.plain{margin-top:12px;background:none;box-shadow:inset 0 0 0 2px #fff}
+ol+.button.plain{margin-top:28px}
+.note{margin-top:14px}
+ol{padding-left:1.4em}
+li{padding-left:.2em;margin-bottom:6px}
+.example{white-space:nowrap;font-weight:600}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.card :focus-visible{outline-color:#1C1917}
+footer{display:flex;flex-wrap:wrap;gap:0 22px;padding-bottom:max(16px,env(safe-area-inset-bottom));font-size:.9rem}
+footer a{display:inline-flex;align-items:center;min-height:44px;color:#fff;text-underline-offset:.2em}

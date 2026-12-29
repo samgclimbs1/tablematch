@@ -8,3 +8,5 @@ Two settings in `_config.yml` decide what the home page shows:
 - `tiktok_url`: while the page says "Coming soon", this adds a button to follow TableMatch on TikTok.
 
 Keep `privacy-policy.html` and `support.html` at these addresses. The App Store listing links to them.
+
+`join/` is where the app's invite links land, as `join/?code=TABLE-XXXXXX`. It follows the same two settings. Keep that address and the `code` name, because invites already sent will use them.
