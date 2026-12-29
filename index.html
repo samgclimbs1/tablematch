@@ -31,7 +31,7 @@ layout: null
     <div class="pitch">
       <h1>“Anything’s fine” is not a restaurant.</h1>
       <p class="lead">TableMatch is an iPhone app where everyone picks Go or Skip on nearby restaurants, and the places your table agrees on land on one list.</p>
-      {% include cta.html id="top" %}
+      {% include cta.html %}
     </div>
 
     <section class="demo" aria-labelledby="demo-title">
@@ -48,7 +48,7 @@ layout: null
       </div>
       <p class="result" id="result" role="status">Go if you’d eat there. Skip if you wouldn’t.</p>
       {% if launched %}<a class="button" id="after" href="{{ site.app_store_url }}" hidden>Get it on the App Store</a>
-      {% elsif site.kit_form_id != "" %}<a class="button" id="after" href="#email-top" hidden>Get an email when it’s out</a>
+      {% elsif site.tiktok_url and site.tiktok_url != "" %}<a class="button" id="after" href="{{ site.tiktok_url }}" hidden>Follow on TikTok for launch news</a>
       {% endif %}<p class="fine">These restaurants and friends are made up. The app shows real places near you.</p>
     </section>
   </div>
@@ -85,7 +85,7 @@ layout: null
     <div class="wrap">
       <h2>Before you ask</h2>
       <dl>
-        {% unless launched %}<div><dt>When is it out?</dt><dd>Soon. There’s no date yet, so the email is the easiest way to know.</dd></div>{% endunless %}
+        {% unless launched %}<div><dt>When is it out?</dt><dd>Soon. There’s no date yet.{% if site.tiktok_url and site.tiktok_url != "" %} We’ll post it on <a href="{{ site.tiktok_url }}">TikTok</a>.{% endif %}</dd></div>{% endunless %}
         <div><dt>What does it cost?</dt><dd>It’s free.</dd></div>
         <div><dt>Is it on Android?</dt><dd>iPhone only for now.</dd></div>
         <div><dt>Do I need an account?</dt><dd>Not to look around. To make or join a table, sign in with Apple or Google.</dd></div>
@@ -97,7 +97,7 @@ layout: null
   <section class="last">
     <div class="wrap">
       <h2>Pick where to eat, together.</h2>
-      {% include cta.html id="bottom" %}
+      {% include cta.html %}
     </div>
   </section>
 </main>

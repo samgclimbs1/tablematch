@@ -1,6 +1,6 @@
 # TableMatch Privacy Policy
 
-_Last updated: December 29, 2026_
+_Last updated: December 25, 2026_
 
 TableMatch helps you and the people you eat with choose a restaurant. This policy explains
 what information the app uses, why, and how to delete it. Questions:
@@ -154,24 +154,6 @@ app from flooding the counts, the server keeps how many batches your account sen
 hour, and deletes it within a day. You can turn this off in **Settings › Help improve
 TableMatch**; whatever is waiting to be sent is then dropped.
 
-## Launch email list
-
-This part is about our website, not the app. If you leave your email address on the website, we
-use it to send you one email asking you to confirm the address and one when TableMatch is on the
-App Store. We don't use it for anything else, sell it or connect it to anything you do in the app.
-
-- **Who holds it.** The list is kept by Kit, the email service we use. Kit receives your email
-  address and standard request data, such as your IP address and when you signed up, and can record
-  whether an email from us was opened or a link in it was tapped. Kit's privacy policy:
-  https://kit.com/privacy
-- **How to leave.** Use the unsubscribe link in either email, or write to
-  tablematchsupport@gmail.com and we'll delete your address.
-- **How long we keep it.** We delete the list within 90 days of the launch email.
-
-The website is hosted on GitHub Pages, and GitHub logs visitors' IP addresses for security. The
-website sets no cookies and has no analytics or ads. GitHub's privacy statement:
-https://docs.github.com/privacy
-
 ## Services we use
 
 - **Google Maps Platform** (Places API and Maps SDK for iOS) provides restaurant listings,
@@ -189,7 +171,7 @@ https://docs.github.com/privacy
   Observe receives the crash and performance reports described above, and Expo's update service
   answers the app's update checks. https://expo.dev/privacy
 
-In the app, we don't use advertising or tracking services. Apart from the crash and performance reports,
+We don't use advertising or tracking services. Apart from the crash and performance reports,
 the weekly counts and the usage stats described above, we don't collect analytics.
 
 ## Deleting your data

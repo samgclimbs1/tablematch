@@ -4,11 +4,11 @@ url: https://samgclimbs1.github.io
 baseurl: /tablematch
 theme: jekyll-theme-minimal
 
-# The number of the Kit form that collects launch emails (Kit > Grow > Landing Pages & Forms).
-# While it is empty, the page says "Coming soon to iPhone" and shows no email box.
-kit_form_id: ""
+# The full link to TableMatch's TikTok, such as https://www.tiktok.com/@name. Before launch, the
+# page asks people to follow it for launch news. While it is empty, there is no follow button.
+tiktok_url: ""
 
-# Launch day: paste the App Store link here. Every email box becomes a download button.
+# Launch day: paste the App Store link here. The page switches to download buttons.
 app_store_url: ""
 
 exclude: [README.md]

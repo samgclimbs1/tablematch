@@ -14,7 +14,6 @@
   const after = document.getElementById('after');
   const intro = result.textContent;
   let at, agreed, began;
-  let joined = false;
 
   const el = (tag, cls, text) => {
     const n = document.createElement(tag);
@@ -93,7 +92,7 @@
 
   function finish() {
     choices.hidden = true;
-    if (after && !joined) after.hidden = false;
+    if (after) after.hidden = false;
     const secs = Math.max(1, Math.round((Date.now() - began) / 1000));
     const s = el('div', 'summary');
     const title = el('h3', '', 'Your table’s list');
@@ -130,44 +129,4 @@
     if (b) vote(b.dataset.vote);
   });
   start();
-
-  // Email box. Without this script, or if Kit can't be reached this way, the form posts normally
-  // and Kit shows its own page.
-  for (const form of document.querySelectorAll('.signup')) {
-    const status = form.querySelector('.status');
-    const button = form.querySelector('button');
-    const input = form.querySelector('input');
-    const label = button.textContent;
-    form.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      button.disabled = true;
-      button.textContent = 'Sending…';
-      status.textContent = '';
-      input.removeAttribute('aria-invalid');
-      let reply = null;
-      try {
-        const r = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
-        reply = await r.json();
-      } catch { /* handled below */ }
-      button.disabled = false;
-      button.textContent = label;
-      if (reply?.status === 'success') {
-        joined = true;
-        if (after) after.hidden = true;
-        for (const f of document.querySelectorAll('.signup')) {
-          f.classList.add('done');
-          f.querySelector('.status').textContent = 'Check your inbox and tap the link to confirm. We’ll email you when TableMatch is out.';
-        }
-        status.focus({ preventScroll: true });
-      } else if (reply?.status === 'failed') {
-        status.textContent = 'That address didn’t work. Check it and try again.';
-        input.setAttribute('aria-invalid', 'true');
-        input.focus();
-      } else if (!navigator.onLine) {
-        status.textContent = 'You’re offline. Check your connection and try again.';
-      } else {
-        form.submit();
-      }
-    });
-  }
 }

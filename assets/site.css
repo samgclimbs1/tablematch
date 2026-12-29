@@ -18,26 +18,19 @@ a{color:inherit;text-underline-offset:.2em}
 
 /* Hero */
 .hero,.last{background:var(--rose);color:#fff}
+.hero{overflow-x:clip}
 .hero :focus-visible,.last :focus-visible{outline-color:#fff}
 .hero .wrap{display:grid;gap:28px;padding-block:24px 56px}
 .pitch{display:grid;gap:20px;align-content:center}
 .lead{font-size:1.15rem;max-width:34em}
 
-/* Email box or download button */
+/* Follow or download button */
 .cta{display:grid;gap:10px;max-width:30rem}
-.cta label,.soon{font-weight:600}
-.row{display:flex;gap:8px}
-.cta input{flex:1;height:52px;padding:0 16px;border:0;border-radius:14px;background:#fff;color:var(--ink);font:inherit;caret-color:var(--rose)}
-.cta input::placeholder{color:#6B645F}
+.soon{font-weight:600;font-size:1.15rem}
 .button{display:inline-flex;align-items:center;justify-content:center;justify-self:start;min-height:52px;padding:0 22px;border:0;border-radius:14px;background:var(--ink);color:#fff;font:600 1rem/1 Inter,system-ui,sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer}
 .button:hover{background:#000}
-.button[disabled]{opacity:.7;cursor:progress}
 .note{font-size:.9rem}
-.status{font-weight:600}
-.status:empty{margin-top:-10px}
-.status:focus,.summary h3:focus{outline:0}
-.signup.done>:not(.status){display:none}
-.signup.done .status{font-size:1.1rem;background:#fff;color:var(--ink);padding:16px 18px;border-radius:14px}
+.summary h3:focus{outline:0}
 
 /* The working card deck */
 .demo{display:grid;gap:14px;justify-items:center;text-align:center}
@@ -114,7 +107,6 @@ footer nav{display:flex;flex-wrap:wrap;gap:0 24px}
 footer nav a{display:inline-flex;align-items:center;min-height:44px}
 .credit{font-size:.85rem;color:var(--soft);max-width:60em}
 
-@media(max-width:350px){.row{flex-direction:column}.cta input{flex:none;width:100%}.row .button{width:100%}}
 @media(min-width:720px){
   .hero .wrap{grid-template-columns:1.15fr 1fr;column-gap:40px;row-gap:20px}
   .hero .brand{grid-column:1/-1}

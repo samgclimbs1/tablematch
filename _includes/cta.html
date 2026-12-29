@@ -3,16 +3,9 @@
   <a class="button" href="{{ site.app_store_url }}">Get it on the App Store</a>
   <p class="note">Free, for iPhone.</p>
 </div>
-{%- elsif site.kit_form_id and site.kit_form_id != "" -%}
-<form class="cta signup" method="post" action="https://app.kit.com/forms/{{ site.kit_form_id }}/subscriptions">
-  <label for="email-{{ include.id }}">Coming soon to iPhone. Want an email when it’s out?</label>
-  <div class="row">
-    <input id="email-{{ include.id }}" type="email" name="email_address" required autocomplete="email" inputmode="email" placeholder="you@example.com" aria-describedby="status-{{ include.id }} note-{{ include.id }}">
-    <button class="button" type="submit">Email me</button>
-  </div>
-  <p class="status" id="status-{{ include.id }}" role="status" tabindex="-1"></p>
-  <p class="note" id="note-{{ include.id }}">One email to confirm your address, one at launch. See the <a href="privacy-policy.html#launch-email-list">privacy policy</a>.</p>
-</form>
 {%- else -%}
-<p class="cta soon">Coming soon to iPhone.</p>
+<div class="cta">
+  <p class="soon">Coming soon to iPhone.</p>
+  {% if site.tiktok_url and site.tiktok_url != "" %}<a class="button" href="{{ site.tiktok_url }}">Follow on TikTok for launch news</a>{% endif %}
+</div>
 {%- endif -%}
