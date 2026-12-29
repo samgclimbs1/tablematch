@@ -1,0 +1,11 @@
+{%- if site.app_store_url and site.app_store_url != "" -%}
+<div class="cta">
+  <a class="button" href="{{ site.app_store_url }}">Get it on the App Store</a>
+  <p class="note">Free, for iPhone.</p>
+</div>
+{%- else -%}
+<div class="cta">
+  <p class="soon">Coming soon to iPhone.</p>
+  {% if site.tiktok_url and site.tiktok_url != "" %}<a class="button" href="{{ site.tiktok_url }}">Follow on TikTok for launch news</a>{% endif %}
+</div>
+{%- endif -%}

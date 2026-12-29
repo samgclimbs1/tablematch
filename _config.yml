@@ -1,3 +1,14 @@
 title: TableMatch
-description: Privacy policy and support for the TableMatch iPhone app
+description: Pick where to eat, together. An iPhone app where everyone picks Go or Skip on nearby restaurants, and the places your table agrees on land on one list.
+url: https://samgclimbs1.github.io
+baseurl: /tablematch
 theme: jekyll-theme-minimal
+
+# The full link to TableMatch's TikTok. Before launch, the
+# page asks people to follow it for launch news. While it is empty, there is no follow button.
+tiktok_url: "https://www.tiktok.com/@tablematch4"
+
+# Launch day: paste the App Store link here. The page switches to download buttons.
+app_store_url: ""
+
+exclude: [README.md]
