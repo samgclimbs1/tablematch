@@ -1,250 +1,186 @@
 # TableMatch Privacy Policy
 
-_Last updated: December 30, 2026_
+Last updated: December 30, 2026
 
-TableMatch helps you and the people you eat with choose a restaurant. This policy explains
-what information the app uses, why, and how to delete it. Questions:
-**tablematchsupport@gmail.com**.
+## Summary
 
-This policy covers version 1.2, which is being tested, and version 1.1. Version 1.1 differs in a few
-ways: it doesn't have learning from your nights and swipes, “Not sure” places stay on your phone, the
-center of a trip you start from where you are is kept to about 100 m rather than 1 km, and the switch
-for usage stats is in **Settings › Help improve TableMatch**.
+This summary is for convenience only. The full policy below controls.
 
-## The short version
+- You can browse without an account. Tables need one.
+- We do not sell personal information, show ads or track you across other companies’ apps and websites.
+- We use your location, if you allow it, to find restaurants near you.
+- People at your tables can see your name and much of what you do there.
+- The learning described in section 5 is optional, and off unless you allow it.
+- You can delete your account and its data in the app at any time.
 
-- No account needed, no ads, no tracking, no selling of data.
-- Your location is used to find restaurants near you. We don't store it, except that a
-  table you create, or a trip you start from where you are, keeps your area rounded to about
-  1 km. Everyone at the table can see its area; only you see your trips.
-- Tables need an account. If you create or join a table, the other people at the table see
-  your name, your votes at that table and your 👍/👎 on places you went to together. Table
-  data is kept until you leave the table or delete your account.
-- As a guest, your taste profile stays on your phone. If you sign in with Apple or Google, your taste, the places you’ve swiped (and the ones you weren’t sure about), your Want to go list, your Been there list (with your stars) and your trip lists are saved to your account.
-- Settings › Delete account (or Delete all my data, for guests) erases everything.
-  Deleted data can stay in our backups for up to 14 days.
-  If you signed in, deleting the app doesn’t delete your account: it and what it saves stay
-  until you sign in again and use Settings › Delete account.
-- Notifications are optional. If you turn them on, your phone's push token is saved with your
-  account so your tables can reach this phone. Notifications from our server name people and
-  tables, never restaurants.
-- Crash and performance reports go to Expo with an anonymous id for this install of the app.
-  They aren't linked to your account and are deleted after 90 days. The app also asks Expo's
-  update service for app updates, with the same anonymous id.
-- We count a few things each week, such as how many tables were created. The counts are
-  numbers only: no ids, names or places.
-- If you have an account, we keep a private history of your Tonight answers and the nights you
-  planned for up to 2 years, to learn which places suit which nights, and we count your swipes
-  toward which places people like most. We ask first, and save nothing for this unless you
-  allow it. You can turn it off in Settings › Privacy, which also deletes that history.
-- To improve the swipe deck and matching, the app adds up how swipes and visits go (for
-  example, how often a card gets a Go by where it sat in the deck) and sends only those
-  totals. You can turn this off in Settings.
+## 1. About this policy
 
-## What we use and why
+This Privacy Policy (the “Policy”) describes how the developer of TableMatch, who is named as the app’s seller on the App Store (“TableMatch”, “we”, “us” or “our”), collects, uses, discloses and keeps personal information. It covers the TableMatch app, its widgets and iMessage app, its website and invite pages, its servers, its notifications and its support (together, the “Service”).
 
-**Location.** With your permission, TableMatch reads your location while you use the app,
-to search for restaurants near you and estimate travel times. Your coordinates are sent to
-Google (see below) as part of each search. TableMatch doesn't keep your location on any
-server, with two exceptions. When you create a table while browsing near you, your current
-area becomes the table's home area. It is rounded to about 1 km (an approximate location,
-not your exact position), stored with the table and visible to everyone at the table, who
-can change it. When you start a trip from where you are, that area is kept with your trip list,
-also rounded to about 1 km, and only you see it. You can decline and search by neighborhood, city or ZIP code instead.
+“Personal information” means information that identifies, or can reasonably be linked to, a particular person. It does not include information that has been aggregated or de-identified.
 
-**Tables.** Tables need an account. When you create or join one, the other people at the
-table see your name, your votes at that table, and your 👍/👎 on places you went to together.
-A table can also have a home area (an approximate location the creator or a member chose),
-which everyone at the table can see and change. When you use Tonight, the people at the
-table see the cuisines and kind of night you picked, what you said the night is for (such as a
-date), whether Tonight looks past your list, the area chosen for Tonight, how you
-swiped on its 3 places, and whether you said you’re in for the pick. If someone adds stops
-before or after the pick (a drink, dessert), everyone there sees them, stored as Google’s place
-ids. With “Best fit”, your phone searches Google near the area for places new to the table and
-sends our server their place ids with cuisine, price, style and rough distance. Your dietary needs
-stay on your phone: only you see the reminder to check a menu. Picks, swipes, “I’m in” and stops count for 12 hours and are deleted from the table the night after. A private copy of your own answers is kept for
-learning (see “Learning from your nights and swipes”). “Add to calendar” opens
-your iPhone’s own new event screen (or Google Calendar) with the place filled in; TableMatch doesn’t see
-what you save there or read your calendar.
-A place on your Want to go list counts as
-your yes at your tables, so people at a table can see when one of your saved places is added
-to the table’s list, and how many of them (never who) want to go to a place. At a table of 2,
-that can tell the other person what you saved. At a table of 3 or more, people also see how
-many said “Not sure” to a place (never who). When you suggest a place to a table, the people
-at it see that you suggested it, and it counts as your yes there. A table can also set a price
-cap and "no fast food", which everyone at it can see and change. Anyone at a table can plan
-nights ahead (up to 90 days): everyone there sees the day and time, who planned it and the place if
-one was chosen (stored as Google's place id, never its name), along with your phone's time zone, so
-reminders show the time you meant. If you mark a night booked, everyone there sees that you booked it,
-the party size, the name it's under and any note you add; it is removed if you leave the table. Names and notes are checked against a list of words that aren't allowed, on your phone and on our server, and nothing is sent anywhere else for that. A plan
-is deleted from the table the night after. If you made the plan, a short record of it is kept for learning (see “Learning from your
-nights and swipes”). If the table hasn’t agreed in Tonight 90 minutes after its places are ready (or
-30 minutes before a planned night), the place most of the table said yes to becomes the pick. To remind a
-table at the time it usually starts Tonight, the server keeps when Tonight was started there over the last
-8 weeks. Your taste profile and your other swipes stay private: nobody at your tables sees them. If you allow learning, your swipes also count toward which places are popular, without showing who swiped (see “Learning from your nights and swipes”). To show counts
-like “Loved by 8 tables nearby”, our server keeps which tables have each place on their list; the
-app only ever shows how many other tables, and only from 3 up, never which ones. Table data is kept until you leave the table or delete your
-account; a table with nobody left is deleted.
+Please read this Policy before using the Service. If you do not agree with it, do not use the Service. Where we ask for your permission for something, we rely on that permission and not on your use of the Service. Our Terms of Use, where they apply to you, also govern your use of the Service, including their limits on liability and their rules on disputes.
 
-**Learning from your nights and swipes.** If you have an account, TableMatch asks you
-about this once, and saves nothing for it unless you allow it. If you do, TableMatch keeps a private history of your
-Tonights and of the nights you planned. It uses this to learn which places suit which times, days
-and groups, and to suggest better places to you, your tables and other people.
+This Policy covers version 1.2 of the app and version 1.1. In version 1.1, the optional learning in section 5 is not available, places you are not sure about stay on your device, the center of a trip started from your location is rounded to about 100 m rather than 1 km, and the switch for usage statistics is in Settings › Help improve TableMatch.
 
-- For each Tonight you answer: the places you were shown, which you said Go or Skip to, the kind of
-  night you picked, and the place that was chosen.
-- For each night you planned, once it has passed: the place, if one was chosen, and whether it was
-  marked booked.
-- For both: the month, the part of the day, whether it was a weekday or a weekend, how many people
-  were in, and which table it was.
+## 2. Information we collect
 
-- For each swipe on the deck: why the card was shown (your taste, something new and so on), where it
-  sat in the deck, the part of the day and whether it was a weekday or a weekend. Now and then the
-  deck deals a card at random, and that swipe also keeps the chance the card had of coming up.
+What we collect depends on how you use the Service. It includes:
 
-Once a week, our server adds up everyone's Go, Must-go and Skip answers to work out
-which places people like more than usual, and the deck shows those a little sooner and others a
-little later. It uses only the answers of people who allowed this.
+- Account information. If you sign in with Apple or Google, we receive an account identifier and, if you share them, your name and email address (Apple may provide a private relay address). Guests are given a random identifier that is not connected to a name, email address or phone number.
+- Location. With your permission, the app reads your device’s location while you use it. You can decline and search by neighborhood, city or ZIP code instead.
+- Searches and preferences. This includes areas and cravings you search for, filters, and dietary needs you choose. Dietary needs are search preferences. Please do not use the Service to give us medical information.
+- Activity and lists. This includes your Go, Must-go, Skip and Not sure choices, your Want to go and Been there lists, ratings, trip lists, and the taste profile the app works out from them. Saved places are kept as Google place identifiers with cuisine, price and style.
+- Table information. This includes table names, members, home areas, votes, suggestions, limits, planned nights with your time zone, booking details and notes, and what you choose in Tonight.
+- Reports, blocks and messages. This includes reports you send or that are about you, your block list, and what you send us when you contact support.
+- Device and notification information. This includes your device’s push token and a random device identifier, if you allow notifications.
+- Diagnostic and technical information. This includes crash, error and performance reports, the app version, the device model and the iOS version, a random identifier for that install of the app, and standard request data such as IP address, date and time.
+- Usage information. This includes the week your account was last active, limits that prevent misuse, and totals of how features are used.
 
-Places are kept as Google's place ids. The history doesn't hold exact times, your location, other
-people's answers, or booking names and notes. Nobody at your tables can see it. What it teaches us
-about a place is used for people outside your table only when at least 5 people, from at least 3
-groups that share no table, are behind it, and we never show who they were.
+We get this information from you, from your device, from other people at your tables (for example, if someone reports you or types your name in a booking), and from the services in section 7. If you give us information about someone else, you confirm that you have the right to do so.
 
-If you also allow it, the history keeps what you said a night was for (one of six choices, such as
-a date or a night with kids) and your answer to “Right for the night?”. We ask about this in the
-same note, or once more if you had already said yes to the rest. We don't use these answers for
-suggestions to other people yet. This part has its own switch in **Settings › Privacy**, and
-turning it off deletes just those answers.
+Guests’ taste profiles, swipes and lists are kept on the device. When you sign in, they are saved to your account.
 
-Each record of a night is deleted after 2 years. Swipes stay with your account until you delete it. If you leave a table, your records stop saying which table it
-was. You can turn this off in **Settings › Privacy**: we then stop saving, and delete your
-history and what we kept about why cards were shown. Suggestions stop counting your swipes at the next weekly update.
+## 3. How we use information
 
-**Reporting and blocking.** If you report someone at a table, the people who run TableMatch get
-your name and theirs, the reason, anything you add, the table's name and any booking names and
-notes they wrote there, so we can look into it. The person isn't told who reported them. Reports
-are deleted after 180 days. If you block someone, our server keeps who they are and the name they
-used, so their name and notes stay hidden from you and you can't join each other's tables. Only
-you see your block list, and unblocking removes them from it.
+We may use personal information to:
 
-**Your account (optional).** You can sign in with Apple or Google. TableMatch receives an
-account identifier and, if you allow it, your name and email (Apple may give a private relay
-address). Your account stores your taste profile, which places you’ve swiped or weren’t sure about, your Want to
-go list, your Been there list with your stars and your trip lists, as Google place identifiers with cuisine, price and style; never restaurant names
-or photos. It also holds the private history described under “Learning from your nights and swipes”, unless you turn that off.
+- provide, run, maintain and support the Service, including finding restaurants, estimating travel times, running tables and saving your lists;
+- personalize suggestions and rankings;
+- send notifications you have allowed, and messages about the Service;
+- understand, develop and improve the Service, including by measuring how features are used;
+- find, prevent and address errors, misuse, fraud, security problems and harmful content, which includes checking names and notes against a list of words that are not allowed;
+- review reports, enforce our Terms of Use and protect the rights, property and safety of TableMatch, the people who use it and others;
+- comply with the law and legal process, and establish, exercise or defend legal claims; and
+- carry out any other purpose we describe when we collect the information, or that you agree to.
 
-**Anonymous identifier.** Guests sign in to Firebase anonymously. This creates a random
-identifier that isn't connected to your name, email or phone number.
+We may create aggregated or de-identified information, such as totals across everyone, and may use and share it for any lawful purpose. We will not try to identify anyone from it. Information saved under section 5 is used only as that section describes.
 
-**Data on your phone.** Your preferences, the taste profile TableMatch learns from your
-swipes, and tonight's table are saved on your phone. So are the places you weren’t sure about, kept
-for up to 180 days so they can come back another day. None of this leaves your phone, except for the
-table data described above and, once you sign in, your taste profile, swiped places (and
-ones you weren’t sure about), Want to go and Been there lists and trip lists, which are stored in Firebase with your account. A
-trip list keeps its name, and a rough center only when the area came from your location
-(about 1 km) or a search in Apple Maps (about 100 m).
+Suggestions are produced automatically. We do not use them to make decisions that have legal or similarly significant effects on anyone.
 
-**Notifications (optional).** TableMatch asks before it sends notifications, and only on a
-table or in Tonight, where they help. If you allow them, the app saves your phone's push token
-(an address for this phone, issued through Apple and Expo) with your account, together with a
-random id that tells your phones apart, so TableMatch can tell you when someone at your
-table starts Tonight, when Tonight's 3 places are ready, when Tonight is waiting on your swipes,
-when Tonight's pick is in, when a new place lands on a table's list, when a place most of a
-table wants just needs your yes, when someone suggests a place to a table, when someone joins a
-table, when someone plans, moves or books a night, the day before it and 3 hours before it, around the time a table usually starts Tonight, once when a table has been quiet for two weeks, when places have been on a table's list for 2 months, and on Sundays with how many places your tables agreed on that week. To clear out phones
-that no longer have the app, the server keeps the receipt for each notification for up to two
-days. These notifications go through
-Expo's push service, which passes them to Apple to deliver. They contain the names of your
-tables and of the people at them, never a restaurant's name. One reminder does name a restaurant:
-“How was …?”, at 11 a.m. after a Tonight pick. Your phone schedules it itself, and it never
-leaves your phone. Signing out deletes this phone's push token, and deleting your account
-deletes all of yours. You can turn notifications off at any time in iOS Settings ›
-Notifications › TableMatch.
+## 4. Location
 
-**Crash and performance reports.** The app sends reports to Expo Observe so we can find and
-fix problems: crashes and errors, and timings such as how long the app took to start and to
-open each screen. They hold crash, performance and diagnostic data, such as what went wrong,
-how long things took, the app version, the iPhone model and the iOS version. Each report comes
-with a random id for this install of the app, which isn't linked to your account, your name or
-your email and changes if you reinstall the app. We never put personal information in error
-messages. Expo deletes these reports after 90 days.
+Your location is sent to Google with restaurant searches, and to Apple to name the area you are in or find an area you type. We do not keep it on our servers, except in two cases, both rounded to about 1 km: a table you create while browsing near you takes your current area as its home area, which everyone at the table can see and change; and a trip you start from where you are keeps that area with your trip list, which only you can see. An area you search for by name may also be saved with a table or trip.
 
-**App updates.** When the app opens, and when you come back to it after 30 minutes or more
-away, it asks Expo's update service whether a newer version of the app's code is ready, and
-downloads it if so. Each check sends the app version, the same random install id the crash
-reports use, standard request data such as your IP address and, after a crash, a short
-description of the error. It doesn't send your account, name, email or location.
+You can turn location access off at any time in iOS Settings.
 
-**Weekly counts.** Our server keeps a few totals for each week: people who used the app, tables
-created, joins, Tonight sessions started, Tonight picks, new matches, We went taps, 👍/👎 given,
-notifications sent, and how many tables picked a place with Tonight. They are numbers only, with
-no ids, names or places. To count each person once a week, the server notes the week you were
-last active, stored with your account id and nothing else, and deleted with your account. The
-same record notes the last week you were sent the Sunday roundup, so it goes out only once.
+## 5. Optional learning from nights and swipes
 
-**Usage stats.** To make the swipe deck and matching better, we keep weekly totals of how
-things go, added up across everyone:
+If you have an account, we ask whether TableMatch may learn from your nights and swipes. We save nothing for this unless you allow it. If you do, we keep:
 
-- swipes on the deck (Go, Must-go, Skip or Not sure), grouped by where the card sat in the
-  deck, why it was shown (your taste, places your tables like, a suggestion, something new and so on),
-  the score TableMatch gave it, how far away it was, its price level, and how many swipes
-  TableMatch had learned from;
-- how often Undo is used, and the stars and "would go again" given to visits;
-- how long a table takes to agree on a place, how long Tonight takes to reach a pick and how
-  many places it showed, and how long after a match a table marks We went;
-- how many taps common things take (planning a night, making a table, getting directions and so
-  on), how often a sheet is opened and how often it's finished, which steps of the walkthrough are
-  seen or skipped, and the first time each main feature is used, grouped by whether the
-  walkthrough was finished.
+- a private history of your Tonight sessions: the places shown, your answers, the kind of night, and the pick;
+- a private history of nights you planned: the place, if one was chosen, and whether it was marked booked;
+- with that history, the table, how many people took part, the month, the part of the day, and whether it was a weekday or weekend; and
+- with your swipes, why and where in the deck each card was shown, the part of the day, and whether it was a weekday or weekend.
 
-The app adds up its own counts on your phone and sends only the totals, about once a minute
-while you use it. They contain no names, accounts, places, locations or ids. To stop a faulty
-app from flooding the counts, the server keeps how many batches your account sent in the last
-hour, and deletes it within a day. You can turn this off in **Settings › Privacy**;
-whatever is waiting to be sent is then dropped.
+With a further permission, we also keep what you said a night was for and your answer to “Right for the night?”.
 
-## Services we use
+We use this information to learn which places suit which occasions, times and groups, and to improve suggestions for you, your tables and others. It affects suggestions to people outside your table only in combined form, and only when at least 5 people from at least 3 unrelated groups are behind it. The history does not include exact times, your location, other people’s answers, or booking names and notes, and we do not show it to your tables.
 
-- **Google Maps Platform** (Places API and Maps SDK for iOS) provides restaurant listings,
-  photos, reviews and the map. Searches include your location or the area you typed.
-  Google's privacy policy: https://policies.google.com/privacy
-- **Google Firebase** (Authentication, Cloud Firestore and Cloud Functions for Firebase)
-  stores table data and, if you sign in, your account data. Firebase Authentication handles
-  sign-in. Server functions in the same Firebase project keep each table’s list.
-  Firebase keeps daily backups of this data for 14 days.
-  https://firebase.google.com/support/privacy
-- **Apple and Google** act as optional sign-in providers (Sign in with Apple, Google
-  Sign-In). Apple: https://www.apple.com/legal/privacy/ Google: https://policies.google.com/privacy
-- **Expo** delivers notifications through its push service, which receives your push token and
-  the notification text and passes them to the **Apple Push Notification service**. Expo
-  Observe receives the crash and performance reports described above, and Expo's update service
-  answers the app's update checks. https://expo.dev/privacy
+Records of nights are deleted after about 2 years. You can withdraw either permission at any time in Settings › Privacy. We then stop saving that information and delete the history and swipe details it covers. Combined results stop counting your swipes at their next weekly update.
 
-We don't use advertising or tracking services. Apart from the crash and performance reports,
-the weekly counts, the usage stats and the private history of your nights described above, we don't collect analytics.
+This is separate from how the Service normally works. Your own choices always shape your own suggestions, and the number of tables that have a place on their list may be used to suggest it to other people, as section 6 describes.
 
-## Deleting your data
+## 6. What other people can see
 
-In the app: **Settings › Delete account** (or **Delete all my data** if you never signed in).
-This deletes your account and everything saved in it, including the history of your nights, removes you, your votes, your thumbs and
-your Tonight picks from every table, deletes tables with nobody left, and erases everything
-stored on your phone. It also deletes your push tokens and your block list, and takes your name off
-reports you sent. Reports about you are kept until they are 180 days old. Deleted data can stay in a backup for up to 14 days. If another phone is still signed in to your
-account, anything it saves after you delete it is removed too, usually the next night; for that, we keep your
-account id and the time you deleted it for up to about two days. Crash and performance reports aren't
-linked to you, so we can't find yours to delete them; Expo deletes them after 90 days.
-Deleting the app also removes the data on your phone. If you signed in, deleting the app
-doesn't delete your account: your account and what it saves (taste profile, swiped places,
-Want to go and Been there lists, name and email) stay until you sign in again and use Settings › Delete
-account.
+Tables are shared spaces. People at a table with you can see:
 
-## Children
+- your name, your votes at that table, places you suggest, and whether you liked places you went to together;
+- the table’s name, home area, price limit and other settings;
+- what you choose in Tonight, including cuisines, the kind of night, what it is for, your swipes on its places, and whether you are in; and
+- nights you plan and bookings you mark, including the time, place, party size, booking name and any note.
 
-TableMatch isn't directed at children under 13 and doesn't knowingly collect their
-information.
+A place on your Want to go list counts as a yes at your tables, so people there may learn that someone saved it, and how many did. At a table of two, that can show the other person what you saved. At a table of three or more, people can also see how many said Not sure, but not who. We may show other people how many tables have a place on their list, once there are at least three, but not which tables.
 
-## Changes
+Think before you share. Do not put sensitive or confidential information in a name or note, and share invite codes only with people you trust. We do not control, and to the fullest extent the law allows are not responsible for, what other people do with information you share with them, including copies they keep.
 
-If this policy changes, we'll update the date above and, for significant changes, mention
-it in the app's release notes.
+## 7. When we disclose information
+
+We may disclose personal information:
+
+- To service providers that help us run the Service. These currently include Google (maps, restaurant searches, sign-in, database, servers and support email), Apple (sign-in, area lookups and notification delivery), Expo (notification delivery, app updates, and crash and performance reports) and GitHub (website hosting). Restaurant searches sent to Google can include your location or area, what you searched for, and your dietary needs. We may add, change or replace providers.
+- To other people at your tables, as section 6 describes.
+- For legal reasons, when we believe in good faith that it is reasonably necessary to comply with the law, legal process or a lawful government request; to enforce our terms; to investigate or prevent fraud, misuse or security problems; or to protect the rights, property or safety of TableMatch, the people who use it or anyone else.
+- In a business change, such as a merger, financing, reorganization, sale or transfer of some or all of the Service or a change in who runs it, including while one is being considered. Information transferred this way stays subject to this Policy until you are told otherwise.
+- With your permission, or at your direction, such as when you open directions, a booking page or your calendar.
+
+We require service providers that handle personal information for us to give it the same or equal protection as this Policy describes and as Apple’s rules require. Where a provider such as Google or Apple decides for itself how it handles information, its own privacy policy applies.
+
+We do not sell personal information, and we do not share it for cross-context behavioral advertising.
+
+## 8. Third-party services and links
+
+The Service includes Google Maps features and content, and Google handles information it receives under the Google Privacy Policy linked below. The Service also links to websites and apps run by others, such as restaurants, booking pages, map apps and social media. We do not control them, and we are not responsible for their content, security or privacy practices. Please read their policies.
+
+## 9. Notifications, diagnostics and usage statistics
+
+Notifications. These are optional. They cover activity at your tables, planned nights, reminders and summaries, and may name your tables and the people at them. They are delivered through Expo and Apple. You can turn them off at any time in iOS Settings.
+
+Diagnostics and updates. The app sends crash, error and performance reports to Expo, and asks Expo’s update service for new versions of the app’s code. Both use a random identifier for that install of the app, which we do not link to your account. We take steps to keep names, email addresses and similar details out of these reports.
+
+Usage statistics. The app and our servers keep weekly totals of how features are used, such as how often cards get a Go, how many taps a task takes and how many tables were created. The totals contain no names, account identifiers, places or locations. You can turn off the statistics your app sends in Settings › Privacy.
+
+## 10. How long we keep information
+
+We keep personal information for as long as we reasonably need it for the purposes in this Policy. In general:
+
+- account information and lists are kept until you delete them or your account;
+- table information is kept until you leave the table or delete your account, and a table with nobody left is deleted;
+- Tonight choices and past planned nights are removed from the table shortly after the night, usually the night after;
+- places you are not sure about come back for up to about 180 days;
+- reports about people are kept for about 180 days;
+- notification receipts and misuse limits are kept for up to a few days;
+- crash and performance reports are kept by Expo for about 90 days; and
+- backups are kept for about 14 days.
+
+We may keep information longer where the law requires or allows it, for example to comply with a legal duty, resolve a dispute, enforce our terms, or protect safety and security. Aggregated and de-identified information may be kept indefinitely.
+
+## 11. Deleting your information
+
+You can delete your account in Settings › Delete account. Guests can use Delete all my data. This deletes your account and what is saved in it, removes you and your votes, ratings and Tonight choices from your tables, deletes your push tokens, block list and any history under section 5, takes your name off reports you sent, and erases the app’s data on that device.
+
+Some information remains for a limited time: nights you planned stay with the table, without your booking details, until they are over; reports about you, until they expire; copies in backups; and your account identifier and the time of deletion, for up to about two days, so that anything another device saves afterward is removed too. Crash and performance reports are not linked to you, so we cannot find or delete yours individually. We cannot delete copies that other people or independent third parties have made.
+
+Deleting the app does not delete your account. If you cannot use the app, email us and we will help once we have confirmed the request is yours.
+
+## 12. Your choices and rights
+
+You can change your lists and preferences in the app, turn location and notifications on or off in iOS Settings, and manage learning and usage statistics in Settings › Privacy. Withdrawing a permission does not affect what was done before you withdrew it.
+
+Depending on where you live, the law may also give you the right to ask for access to your personal information, a copy of it, its correction or its deletion, to object to or limit some uses, to appeal our decision, or to complain to a regulator. To make a request, email us. You may use an authorized agent where the law allows. We may need to confirm your identity, and we may decline or limit a request where the law allows. We will not treat you unfairly for using your rights.
+
+## 13. California and other U.S. states
+
+This section gives information that some state laws call for. Including it does not mean that a particular law applies to us.
+
+In the past 12 months we may have collected these categories of personal information: identifiers; internet or other network activity; geolocation data, which may be precise; content and preferences you provide; and inferences drawn from them, such as your taste profile. Sections 2, 3, 7 and 10 describe the sources, purposes, recipients and retention periods. We have not sold personal information or shared it for cross-context behavioral advertising, and we have no actual knowledge of doing so for anyone under 16. We use sensitive information, such as precise location, only to provide the Service.
+
+We do not track people over time across other companies’ websites or apps, and do not allow others to do so through the Service for advertising. For that reason, we do not respond to Do Not Track signals. We do not disclose personal information to third parties for their own direct marketing.
+
+## 14. International use
+
+We run the Service from the United States, and we and our service providers may process and store information there and in other countries, whose privacy laws may differ from those where you live. Where the law requires a legal basis, we rely on what is needed to provide the Service to you, your consent, our legitimate interests in running, improving and protecting the Service, and our legal duties.
+
+## 15. Security
+
+We use reasonable measures designed to protect personal information. No app, network or storage system is completely secure, and to the fullest extent the law allows, we do not guarantee that information will never be lost, misused, or accessed or changed without permission. You are responsible for keeping your device and your Apple or Google account secure. Tell us promptly if you believe your account has been misused.
+
+## 16. Children
+
+The Service is not directed to children under 13, and we do not knowingly collect personal information from them. If you believe a child under 13 has given us personal information, email us and we will take appropriate steps to delete it. People under 18 may use the Service only as our Terms of Use allow.
+
+## 17. Changes to this policy
+
+We may update this Policy from time to time. The date at the top shows when it last changed. If a change is significant, we will give notice in a way we consider reasonable, such as in the app, in its release notes or on our website, and we will ask for your consent where the law requires it. Changes apply from the date they are posted, unless we say otherwise.
+
+## 18. Contact
+
+Questions, requests and privacy notices: tablematchsupport@gmail.com.
+
+## Links
+
+- [Google Privacy Policy](https://policies.google.com/privacy)
+- [Firebase privacy and security](https://firebase.google.com/support/privacy)
+- [Apple Privacy Policy](https://www.apple.com/legal/privacy/)
+- [Expo Privacy Policy](https://expo.dev/privacy)
+- [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
