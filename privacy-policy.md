@@ -7,9 +7,9 @@ what information the app uses, why, and how to delete it. Questions:
 **tablematchsupport@gmail.com**.
 
 This policy covers version 1.2, which is being tested, and version 1.1. Version 1.1 differs in a few
-ways: it doesn't have learning from your nights and swipes, “Not sure” places stay on your phone, a
-trip list's center from Apple Maps or your location is kept to about 100 m rather than 1 km, and the
-switch for usage stats is in **Settings › Help improve TableMatch**.
+ways: it doesn't have learning from your nights and swipes, “Not sure” places stay on your phone, the
+center of a trip you start from where you are is kept to about 100 m rather than 1 km, and the switch
+for usage stats is in **Settings › Help improve TableMatch**.
 
 ## The short version
 
